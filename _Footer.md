@@ -1,7 +1,7 @@
 # Como usar la aplicación
  Aquí puede ingresar el usuario a la base de datos para luego iniciar sesión.
 
- ![Server](https://user-images.githubusercontent.com/37676866/120137298-334c7700-c191-11eb-971a-e6149914fbd8.png)
+ ![Server](https://user-images.githubusercontent.com/37676866/120137900-8bd04400-c192-11eb-9bd6-1cd5c28248c9.png)
 
  Aquí iniciamos sesión usando la ip que esta en la imagen anterior y el usuario creado desde el servidor para poder enviar imágenes al servidor y cargar las imágenes que contiene la carpeta del usuario.
 
