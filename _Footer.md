@@ -3,7 +3,7 @@
 
  ![Server](https://user-images.githubusercontent.com/37676866/120137298-334c7700-c191-11eb-971a-e6149914fbd8.png)
 
- Aquí iniciamos sesión para poder enviar imágenes al servidor y cargar las imágenes que contiene la carpeta del usuario.
+ Aquí iniciamos sesión usando la ip que esta en la imagen anterior y el usuario creado desde el servidor para poder enviar imágenes al servidor y cargar las imágenes que contiene la carpeta del usuario.
 
 ![cliente](https://user-images.githubusercontent.com/37676866/120137309-39daee80-c191-11eb-9eed-c9ab19d2471c.png)
 
